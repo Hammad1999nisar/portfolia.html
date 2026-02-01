@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hammad Nisar — Portfolio</title>
+  <style>
+    :root { --accent:#6d28d9; --text:#1f2937; --bg:#f7f7f7; }
+    body { margin:0; font-family:system-ui,Segoe UI,Arial,sans-serif; color:var(--text); background:var(--bg); }
+    header { background:var(--accent); color:#fff; padding:16px; text-align:center; }
+    main { max-width:900px; margin:24px auto; padding:0 16px; }
+    section { background:#fff; padding:16px; border-radius:12px; margin-bottom:16px; }
+    h2 { margin:0 0 10px; }
+    video, audio { width:100%; display:block; }
+    .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+    .gallery img { width:100%; height:auto; border-radius:8px; }
+    .badge { display:inline-block; background:var(--accent); color:#fff; padding:8px 12px; border-radius:999px; animation:pulse 1.6s infinite; }
+    @keyframes pulse { 0%{transform:scale(1)} 50%{transform:scale(1.06)} 100%{transform:scale(1)} }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hammad Nisar</h1>
+    <p>Front‑end learner focused on clean, accessible interfaces.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Video</h2>
+      <!-- Replace src with a local file: video.mp4 -->
+      <video controls preload="metadata">
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+        Your browser does not support HTML5 video.
+      </video>
+    </section>
+
+    <section>
+      <h2>Audio</h2>
+      <!-- Replace src with a local file: audio.mp3 -->
+      <audio controls preload="metadata">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <section>
+      <h2>Image Gallery</h2>
+      <div class="gallery">
+        <img src="https://picsum.photos/seed/h1/500/320" alt="Layout sample">
+        <img src="https://picsum.photos/seed/h2/500/320" alt="Component sample">
+        <img src="https://picsum.photos/seed/h3/500/320" alt="Form sample">
+      </div>
+    </section>
+
+    <section>
+      <h2>Key Skill</h2>
+      <span class="badge">Accessibility First</span>
+    </section>
+  </main>
+</body>
+</html>
